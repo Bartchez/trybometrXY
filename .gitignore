@@ -1,0 +1,13 @@
+# .NET build artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# Local runtime settings
+trybometr_settings.json
+
+# Exported measurement CSVs
+*.csv
