@@ -30,8 +30,8 @@
                 <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
                     <Ellipse x:Name="DotGsv" Width="10" Height="10" Fill="#EF4444" Margin="0,0,6,0"/>
                     <TextBlock Text="Siłomierz GSV-4USB:" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,6,0"/>
-                    <ComboBox x:Name="CmbGsvPort" Width="82" Margin="0,0,4,0"/>
-                    <ComboBox x:Name="CmbGsvBaud" Width="76" Margin="0,0,6,0"/>
+                    <ComboBox x:Name="CmbGsvPort" Width="90" Margin="0,0,4,0"/>
+                    <ComboBox x:Name="CmbGsvBaud" Width="88" Margin="0,0,6,0"/>
                     <Button x:Name="BtnGsvConnect" Content="Połącz" Click="BtnGsvConnect_Click" Background="#1D4ED8" Margin="0,0,4,0"/>
                     <Button x:Name="BtnGsvSim" Content="Symulacja" Click="BtnGsvSim_Click" Margin="0,0,4,0"/>
                     <Button x:Name="BtnGsvTare" Content="Taruj 0 N" Click="BtnGsvTare_Click" Background="#0F766E"/>
@@ -41,7 +41,7 @@
                 <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
                     <Ellipse x:Name="DotEsp" Width="10" Height="10" Fill="#EF4444" Margin="0,0,6,0"/>
                     <TextBlock Text="ESP32-S3 (XY):" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,6,0"/>
-                    <ComboBox x:Name="CmbEspPort" Width="82" Margin="0,0,6,0"/>
+                    <ComboBox x:Name="CmbEspPort" Width="90" Margin="0,0,6,0"/>
                     <Button x:Name="BtnEspConnect" Content="Połącz" Click="BtnEspConnect_Click" Background="#1D4ED8" Margin="0,0,4,0"/>
                     <Button x:Name="BtnEspSim" Content="Symulacja" Click="BtnEspSim_Click" Margin="0,0,4,0"/>
                     <Button Content="↻ Porty" Click="BtnRefreshPorts_Click" ToolTip="Odśwież listę portów COM"/>
@@ -381,12 +381,12 @@
                         <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="4,0,4,5">
                             <TextBlock Text="Zależność siły od trajektorii:" FontWeight="Bold" VerticalAlignment="Center"
                                        Foreground="{StaticResource AccentAmber}" Margin="0,0,10,0"/>
-                            <ComboBox x:Name="CmbForceTrajMode" Width="230" Margin="0,0,10,0" SelectionChanged="ForceTrajOptionsChanged">
+                            <ComboBox x:Name="CmbForceTrajMode" Width="260" Margin="0,0,10,0" SelectionChanged="ForceTrajOptionsChanged">
                                 <ComboBoxItem Content="Mapa cieplna siły na trajektorii XY" IsSelected="True"/>
                                 <ComboBoxItem Content="Siła w funkcji drogi F(s) — cykle"/>
                             </ComboBox>
                             <TextBlock Text="Składowa:" VerticalAlignment="Center" Margin="0,0,6,0"/>
-                            <ComboBox x:Name="CmbForceMetric" Width="155" Margin="0,0,10,0" SelectionChanged="ForceTrajOptionsChanged">
+                            <ComboBox x:Name="CmbForceMetric" Width="178" Margin="0,0,10,0" SelectionChanged="ForceTrajOptionsChanged">
                                 <ComboBoxItem Content="Ft — siła tarcia [N]" IsSelected="True"/>
                                 <ComboBoxItem Content="Fx [N]"/>
                                 <ComboBoxItem Content="Fy [N]"/>
